@@ -21,7 +21,6 @@ Built an LLM-based AI agent for automated analysis and auditing of employee expe
 
 ## 🔨 Currently Building
 
-- 🧠 Deep Learning Project — CardioSense: ECG Arrhythmia Detection & Reporting System
 - 📝 NLP Project — In Progress
 
 Both projects are currently under development and will be shared soon.
