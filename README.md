@@ -7,8 +7,8 @@ I enjoy building practical AI/ML projects and exploring how intelligent systems 
 
 ## 🚀 Featured Projects
 
-### 🎬 CineMatch
-AI-powered movie recommendation and discovery web application with content-based recommendations, mood-based discovery and filtering.
+### 🫀 CardioSense – ECG Arrhythmia Detection & Reporting System
+Deep learning-based system for detecting cardiac arrhythmias from ECG signals and generating automated reports.
 
 ### 🛡️ SentinelAI
 AI-powered Python code analysis and security dashboard for identifying potential issues in Python code.
