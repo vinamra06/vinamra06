@@ -23,8 +23,6 @@ Built an LLM-based AI agent for automated analysis and auditing of employee expe
 
 - 📝 NLP Project — In Progress
 
-Both projects are currently under development and will be shared soon.
-
 ## 🛠️ Tech & Tools
 
 Python • Machine Learning • Deep Learning • NLP • SQL • Flask • Git & GitHub
