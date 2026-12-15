@@ -1,32 +1,49 @@
 # Hi, I'm Vinamra Agarwal 👋
 
-🎓 B.Tech Computer Science & AI Student  
-🤖 Interested in Artificial Intelligence, Machine Learning & Intelligent Systems
+### AI & NLP Developer | B.Tech CSE (AI & ML) | Building Intelligent Systems
 
-I enjoy building practical AI/ML projects and exploring how intelligent systems can solve real-world problems.
+I'm a third-year Computer Science student focused on developing practical AI applications and intelligent systems.
 
-## 🚀 Featured Projects
+My interests lie in **Natural Language Processing, Large Language Models, Deep Learning, and AI-powered applications**. I enjoy taking ideas beyond experimentation and turning them into functional, real-world projects.
 
-### 🫀 CardioSense – ECG Arrhythmia Detection & Reporting System
-Deep learning-based system for detecting cardiac arrhythmias from ECG signals and generating automated reports.
+---
 
-### 🛡️ SentinelAI
-AI-powered Python code analysis and security dashboard for identifying potential issues in Python code.
+### 🧠 Technical Focus
 
-### 🚁 Smart Drone Delivery
-Secure drone delivery system focused on voice-based OTP verification and parcel handover. Gazebo simulation is currently in progress.
+- **Artificial Intelligence:** Machine Learning, Deep Learning, Neural Networks
+- **NLP & LLMs:** Natural Language Processing, Transformers, LLM Applications
+- **Development:** Python, FastAPI, Flask, SQL, REST APIs
+- **Tools & Infrastructure:** Docker, Git, GitHub, Linux
+- **Currently Exploring:** RAG, LangChain, LangGraph, AI Agents, MLOps
 
-### 🤖 Expense Audit Agent – LLM-Based Policy Compliance 
-Built an LLM-based AI agent for automated analysis and auditing of employee expense claims.
+### 🚀 Selected Projects
 
-## 🔨 Currently Building
+| Project | Description |
+|---|---|
+| [❤️ CardioSense](https://github.com/vinamra06/CardioSense) | Deep learning-based ECG arrhythmia detection, classification and explainable reporting. |
+| [🛡️ SentinelAI](https://github.com/vinamra06/SentinelAI) | Python code analysis and security dashboard using AST-based analysis. |
+| [🤖 Expense Audit Agent](https://github.com/vinamra06/Expense-Audit-Agent-) | LLM-powered expense auditing and policy compliance workflow. |
+| [🚁 Smart Drone Delivery](https://github.com/vinamra06/Smart-Drone-Delivery) | Voice-based OTP verification and secure parcel handover system. |
 
-- 📝 NLP Project — In Progress
+### 💼 Experience
 
-## 🛠️ Tech & Tools
+**CDAC Noida — UAV Department**  
+AI/ML Internship | June – July 2026
 
-Python • Machine Learning • Deep Learning • NLP • SQL • Flask • Git & GitHub
+Explored Python-based intelligent systems, speech recognition, ROS, Gazebo simulation and SQLite.
 
-## 📚 Currently Exploring
+### 🎯 Current Learning Goals
 
-Artificial Intelligence • Deep Learning • NLP • MLOps • AI Agents
+- Advancing in NLP and Transformer architectures
+- Building LLM-powered applications
+- Exploring Retrieval-Augmented Generation (RAG)
+- Learning agentic AI workflows and MLOps
+
+### 🤝 Let's Connect
+
+- **LinkedIn:** [Vinamra Agarwal](https://www.linkedin.com/in/vinamra-agarwal-a58931322/)
+- **GitHub:** [@vinamra06](https://github.com/vinamra06)
+
+---
+
+*Building, learning, experimenting, and improving — one project at a time.*
