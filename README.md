@@ -14,7 +14,7 @@ My interests lie in **Natural Language Processing, Large Language Models, Deep L
 - **NLP & LLMs:** Natural Language Processing, Transformers, LLM Applications
 - **Development:** Python, FastAPI, Flask, SQL, REST APIs
 - **Tools & Infrastructure:** Docker, Git, GitHub, Linux
-- **Currently Exploring:** RAG, LangChain, LangGraph, AI Agents, MLOps
+- **Currently Exploring:** RAG, AI Agents, MLOps
 
 ### 🚀 Selected Projects
 
